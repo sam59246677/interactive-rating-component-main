@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap');
+
+body {
+  background: hsl(216, 12%, 8%);
+  color: white;
+  font-family: 'Overpass', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: hsl(213, 19%, 18%);
+  padding: 2rem;
+  width: 350px;
+  border-radius: 1.5rem;
+  text-align: left;
+}
+
+.icon-star {
+  background: hsl(216, 12%, 15%);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card h2 {
+  margin-top: 20px;
+}
+
+.card p {
+  color: hsl(217, 12%, 63%);
+  font-size: 14px;
+  line-height: 1.5rem;
+}
+
+.rating-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin: 1.5rem 0;
+}
+
+.rating-btn {
+  background: hsl(216, 12%, 15%);
+  color: hsl(217, 12%, 63%);
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.rating-btn:hover {
+  background: hsl(25, 97%, 53%);
+  color: white;
+}
+
+.rating-btn.active {
+  background: hsl(217, 12%, 63%);
+  color: white;
+}
+
+.submit-btn {
+  width: 100%;
+  background: hsl(25, 97%, 53%);
+  padding: 0.8rem;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.submit-btn:hover {
+  background: white;
+  color: hsl(25, 97%, 53%);
+}
+
+.thank-you {
+  text-align: center;
+}
+
+.thank-you .selected-box {
+  background: hsl(216, 12%, 15%);
+  padding: 8px 20px;
+  border-radius: 20px;
+  color: hsl(25, 97%, 53%);
+  margin: 1rem auto;
+  display: inline-block;
+}
+
+.hidden {
+  display: none;
+}
